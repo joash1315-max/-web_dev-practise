@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Bytecode
+__pycache__/
+*.py[cod]
+
+# Local Database & Secrets
+db.sqlite3
+.env
+
+# IDE / Editor Settings
+.vscode/
+.idea/
